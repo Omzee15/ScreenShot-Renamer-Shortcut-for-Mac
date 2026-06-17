@@ -1,0 +1,10 @@
+# Never commit your real API key
+.env
+
+# Runtime log
+screenshot_renamer.log
+
+# macOS / Python cruft
+.DS_Store
+__pycache__/
+*.pyc

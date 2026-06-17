@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.screenshot-renamer</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <!-- setup.sh fills in the correct python3 path automatically -->
+        <string>/usr/bin/env</string>
+        <string>python3</string>
+        <string>SCRIPT_PATH_PLACEHOLDER</string>
+    </array>
+
+    <!-- Pass your API key to the script -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>GEMINI_API_KEY</key>
+        <string>YOUR_API_KEY_HERE</string>
+    </dict>
+
+    <!-- Start on login -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Restart automatically if it crashes -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- Throttle: don't restart more than once every 10 seconds -->
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+
+    <!-- Log files -->
+    <key>StandardOutPath</key>
+    <string>LOGS_PATH_PLACEHOLDER/screenshot-renamer.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>LOGS_PATH_PLACEHOLDER/screenshot-renamer.err.log</string>
+</dict>
+</plist>
